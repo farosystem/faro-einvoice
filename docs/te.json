@@ -1,0 +1,59 @@
+{
+  "CodigoCliente": "224",
+  "DocElectronicos": [
+    {
+      "Encabezado": {
+        "TipoDocumento": 4,
+        "SecuenciaControlada": 0,
+        "NumeroConsecutivo": "00100001040000021342",
+        "Clave": "50609122500310179753400100001040000021342100077243",
+        "SecuenciaDocumento": 0,
+        "Sucursal": "1",
+        "Terminal": "1",
+        "SituacionEnvio": 1,
+        "CodigoActividad": "6202.0",
+        "FechaEmision": "2025-12-09T17:09:12",
+        "CondicionVenta": 1,
+        "PlazoCredito": "0",
+        "TipoCambio": 1,
+        "CodigoMoneda": 1
+      },
+      "LineasDetalle": [
+        {
+          "EsServicio": "N",
+          "CodigoTipo": "01",
+          "Codigo": "000131",
+          "PartidaArancelaria": "",
+          "Cantidad": "8",
+          "UnidadMedida": 1,
+          "UnidadMedidaComercial": "",
+          "Detalle": "2.5 L Ref Pet Coca-Cola",
+          "PrecioUnitario": "1164.00",
+          "CodigoCabys": "2449001000000",
+          "DescripcionExtra": "",
+          "BaseImponible": 0,
+          "DescuentoMonto": 58.2,
+          "DescuentoDetalle": "Descuento distribuidor",
+          "DescuentoCodigo": "07",
+          "Impuestos": [
+            {
+              "Codigo": "01",
+              "CodigoTarifa": "08",
+              "Tarifa": 13,
+              "FactorIVA": 0,
+              "MontoExportacion": 0,
+              "Exoneracion": null
+            }
+          ]
+        }
+      ],
+      "MedioPago": [
+        {
+          "TipoMedioPago": "01",
+          "TotalMedioPago": "9996.43"
+        }
+      ],
+      "InformacionReferencia": null
+    }
+  ]
+}

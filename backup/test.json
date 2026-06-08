@@ -1,0 +1,62 @@
+[
+    {
+        "tipo": "RESTAURANTE",
+        "codigoCabys": 6331000000000,
+        "descripcion": "Suministro de comida, servicio de restaurante con mesero",
+        "impuestos": {
+            "nombre": "IVA",
+            "impuesto": 13
+        },
+        "nombre": "",
+        "pais": "Costa Rica",
+        "unidad": "",
+        "existencias": 0,
+        "estado": "ACTIVO",
+        "referenciaInterna": "",
+        "codigoBarras": "",
+        "precioCompra": 1200,
+        "precioCostoPromedio": 0,
+        "margen": 10,
+        "__v": 0
+    },
+    {
+        "tipo": "RESTAURANTE",
+        "codigoCabys": 6340001000100,
+        "descripcion": "Café caliente, servido",
+        "impuestos": {
+            "nombre": "IVA",
+            "impuesto": 13
+        },
+        "nombre": "",
+        "pais": "Costa Rica",
+        "unidad": "",
+        "existencias": 0,
+        "estado": "ACTIVO",
+        "referenciaInterna": "",
+        "codigoBarras": "",
+        "precioCompra": 1200,
+        "precioCostoPromedio": 0,
+        "margen": 10,
+        "__v": 0
+    },
+    {
+        "tipo": "RESTAURANTE",
+        "codigoCabys": 6340001000200,
+        "descripcion": "Té caliente, servido",
+        "impuestos": {
+            "nombre": "IVA",
+            "impuesto": 13
+        },
+        "nombre": "",
+        "pais": "Costa Rica",
+        "unidad": "",
+        "existencias": 0,
+        "estado": "ACTIVO",
+        "referenciaInterna": "",
+        "codigoBarras": "",
+        "precioCompra": 1200,
+        "precioCostoPromedio": 0,
+        "margen": 10,
+        "__v": 0
+    }
+]

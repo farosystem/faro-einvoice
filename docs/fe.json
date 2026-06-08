@@ -1,0 +1,69 @@
+{
+  "CodigoCliente": 101,
+  "DocElectronicos": [
+    {
+      "Encabezado": {
+        "TipoDocumento": 1,
+        "SecuenciaControlada": 0,
+        "NumeroConsecutivo": "00700001010000008484",
+        "Clave": "50610122500310165857300700001010000008484100239610",
+        "SecuenciaDocumento": 0,
+        "Sucursal": "7",
+        "Terminal": "1",
+        "SituacionEnvio": 1,
+        "CodigoActividad": "642005",
+        "FechaEmision": "2025-12-10T08:40:01",
+        "CondicionVenta": 1,
+        "PlazoCredito": "0",
+        "TipoCambio": 1,
+        "CodigoMoneda": 1,
+        "Receptor": {
+          "Nombre": "Fellgbing Yi",
+          "IdentificacionTipo": 3,
+          "IdentificacionNumero": "115600784023",
+          "NombreComercial": "GRUPOS UNIDOS",
+          "CorreoElectronico": "superarenal1156@gmail.com",
+          "CorreoElectronicoCC": "",
+          "ActividadEconomica": ""
+        }
+      },
+      "LineasDetalle": [
+        {
+          "EsServicio": "S",
+          "CodigoTipo": "01",
+          "Codigo": "000004",
+          "PartidaArancelaria": "",
+          "Cantidad": "31915",
+          "UnidadMedida": 1,
+          "UnidadMedidaComercial": "",
+          "Detalle": "Tiempo Aire (TAE)",
+          "PrecioUnitario": "1.00",
+          "CodigoCabys": "8419000000000",
+          "DescripcionExtra": "",
+          "BaseImponible": 0,
+          "DescuentoMonto": 0.060003133322888924,
+          "DescuentoDetalle": "Descuento distribuidor",
+          "DescuentoCodigo": "07",
+          "Impuestos": [
+            {
+              "EsServicioSalud": "N",
+              "Codigo": "01",
+              "CodigoTarifa": "01",
+              "Tarifa": 0,
+              "FactorIVA": 0,
+              "MontoExportacion": 0,
+              "Exoneracion": null
+            }
+          ]
+        }
+      ],
+      "MedioPago": [
+        {
+          "TipoMedioPago": "01",
+          "TotalMedioPago": "30000.00"
+        }
+      ],
+      "InformacionReferencia": null
+    }
+  ]
+}

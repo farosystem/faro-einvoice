@@ -1,0 +1,63 @@
+{
+  "CodigoCliente": "1",
+  "DocElectronicos": [
+    {
+      "Encabezado": {
+        "TipoDocumento": 1,
+        "SecuenciaControlada": 1,
+        "NumeroConsecutivo": "",
+        "Clave": "",
+        "SecuenciaDocumento": 0,
+        "Sucursal": "1",
+        "Terminal": "1",
+        "SituacionEnvio": 1,
+        "CodigoActividad": "6202.0",
+        "FechaEmision": "2026-02-02T10:00:00",
+        "CondicionVenta": 1,
+        "PlazoCredito": "0",
+        "TipoCambio": 500,
+        "CodigoMoneda": "2",
+        "Receptor": {
+          "Nombre": "NOMBRE S.A.",
+          "IdentificacionTipo": "02",
+          "IdentificacionNumero": "3101555555",
+          "NombreComercial": null,
+          "CorreoElectronico": "info@sitec.cr",
+          "CorreoElectronicoCC": "CORREO@CORREO.COM",
+          "ActividadEconomica": "6201.0"
+        }
+      },
+      "LineasDetalle": [
+        {
+          "EsServicio": "S",
+          "CodigoCabys": "8314100009900",
+          "CodigoTipo": "01",
+          "Codigo": "00001",
+          "PartidaArancelaria": "",
+          "Cantidad": "15953",
+          "UnidadMedida": 24,
+          "UnidadMedidaComercial": "",
+          "Detalle": "API Factura Electronica",
+          "PrecioUnitario": "0.0145",
+          "DescripcionExtra": "",
+          "BaseImponible": 0,
+          "DescuentoMonto": 0,
+          "DescuentoDetalle": "",
+          "DescuentoCodigo": "",
+          "Impuestos": [
+            {
+              "Codigo": "01",
+              "CodigoTarifa": "08",
+              "Tarifa": 13,
+              "FactorIVA": 0,
+              "MontoExportacion": 0,
+              "Exoneracion": null
+            }
+          ]
+        }
+      ],
+      "MedioPago": [{ "TipoMedioPago": "04", "TotalMedioPago": "139" }],
+      "InformacionReferencia": null
+    }
+  ]
+}

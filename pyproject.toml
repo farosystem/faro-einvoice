@@ -1,0 +1,15 @@
+[project]
+name = "faro-einvoice-api"
+version = "1.0.0"
+description = "API de integración para la emisión y consulta de facturas electrónicas de Costa Rica (Ministerio de Hacienda)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.128.6",
+    "httpx>=0.28.1",
+    "motor>=3.7.1",
+    "pydantic-settings>=2.12.0",
+    "pymongo>=4.16.0",
+    "python-dotenv>=1.2.1",
+    "uvicorn>=0.40.0",
+]
